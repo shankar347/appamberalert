@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795441111224",
+    "project_id": "amberalertapp-50664",
+    "storage_bucket": "amberalertapp-50664.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795441111224:android:836bc1acaf87d51932d44d",
+        "android_client_info": {
+          "package_name": "com.appamberalert"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJImVE0DBS5oG9zZMGHLQvV6aUtiLJWRc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
